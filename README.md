@@ -68,10 +68,10 @@ It has more than 77,000 users, almost 60,000 a month by Telegram's own count, an
 ### In Telegram
 
 <p>
-<a href="https://t.me/tutly_robot"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 1011px)" srcset="https://raw.githubusercontent.com/prodbyEDDY/prodbyEDDY/main/art/tutly-phone-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/prodbyEDDY/prodbyEDDY/main/art/tutly-still.webp"><source media="(max-width: 1011px)" srcset="https://raw.githubusercontent.com/prodbyEDDY/prodbyEDDY/main/art/tutly-phone.webp"><img src="https://raw.githubusercontent.com/prodbyEDDY/prodbyEDDY/main/art/tutly.webp" width="100%" align="top" alt="Tutly: 13 mini-games, 20 people in a room. On the phone, a game of air hockey"></picture></a>
+<a href="https://t.me/tutly_robot"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 1011px)" srcset="https://raw.githubusercontent.com/prodbyEDDY/prodbyEDDY/main/art/tutly-phone-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/prodbyEDDY/prodbyEDDY/main/art/tutly-still.webp"><source media="(max-width: 1011px)" srcset="https://raw.githubusercontent.com/prodbyEDDY/prodbyEDDY/main/art/tutly-phone.webp"><img src="https://raw.githubusercontent.com/prodbyEDDY/prodbyEDDY/main/art/tutly.webp" width="100%" align="top" alt="Tutly: 26 mini-games, 20 people in a room. On the phone, a game of air hockey"></picture></a>
 </p>
 
-**Tutly** is 13 mini-games and voice rooms that open right in Telegram: air hockey, chess, Durak, Spy, ice sumo and more. The app finds you an opponent, or you invite a friend with a link. Up to 20 people talk in one room, play at the tables or watch someone else's match. Ratings, tournaments and an AI to train against are there too. Built with TypeScript, Node.js, WebSocket and Three.js.
+**Tutly** is 26 mini-games and voice rooms that open right in Telegram: air hockey, chess, pool, Durak, Mafia, Spy, ice sumo and more. The app finds you an opponent, or you invite a friend with a link. Up to 20 people talk in one room, play at the tables or watch someone else's match. Ratings, tournaments and an AI to train against are there too. Built with TypeScript, Node.js, WebSocket and Three.js.
 
 <p>
 <a href="https://t.me/tutly_robot"><img src="https://raw.githubusercontent.com/prodbyEDDY/prodbyEDDY/main/art/btn-tutly.svg" height="35" alt="Play in Telegram"></a>

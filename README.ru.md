@@ -68,10 +68,10 @@
 ### В Telegram
 
 <p>
-<a href="https://t.me/tutly_robot"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 1011px)" srcset="https://raw.githubusercontent.com/prodbyEDDY/prodbyEDDY/main/art/tutly-ru-phone-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/prodbyEDDY/prodbyEDDY/main/art/tutly-ru-still.webp"><source media="(max-width: 1011px)" srcset="https://raw.githubusercontent.com/prodbyEDDY/prodbyEDDY/main/art/tutly-ru-phone.webp"><img src="https://raw.githubusercontent.com/prodbyEDDY/prodbyEDDY/main/art/tutly-ru.webp" width="100%" align="top" alt="Tutly: 13 мини-игр, 20 человек в комнате"></picture></a>
+<a href="https://t.me/tutly_robot"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 1011px)" srcset="https://raw.githubusercontent.com/prodbyEDDY/prodbyEDDY/main/art/tutly-ru-phone-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/prodbyEDDY/prodbyEDDY/main/art/tutly-ru-still.webp"><source media="(max-width: 1011px)" srcset="https://raw.githubusercontent.com/prodbyEDDY/prodbyEDDY/main/art/tutly-ru-phone.webp"><img src="https://raw.githubusercontent.com/prodbyEDDY/prodbyEDDY/main/art/tutly-ru.webp" width="100%" align="top" alt="Tutly: 26 мини-игр, 20 человек в комнате"></picture></a>
 </p>
 
-**Tutly** это 13 мини-игр и голосовые комнаты прямо в Telegram: аэрохоккей, шахматы, дурак, «Шпион», ледовое сумо и другие. Соперник находится сам, друга можно позвать ссылкой. В одной комнате до 20 человек говорят голосом, играют за столами или смотрят чужую партию. Ещё есть рейтинг, турниры и ИИ для тренировки. Внутри TypeScript, Node.js, WebSocket и Three.js.
+**Tutly** это 26 мини-игр и голосовые комнаты прямо в Telegram: аэрохоккей, шахматы, бильярд, дурак, «Мафия», «Шпион», ледовое сумо и другие. Соперник находится сам, друга можно позвать ссылкой. В одной комнате до 20 человек говорят голосом, играют за столами или смотрят чужую партию. Ещё есть рейтинг, турниры и ИИ для тренировки. Внутри TypeScript, Node.js, WebSocket и Three.js.
 
 <p>
 <a href="https://t.me/tutly_robot"><img src="https://raw.githubusercontent.com/prodbyEDDY/prodbyEDDY/main/art/btn-tutly-ru.svg" height="35" alt="Играть в Telegram"></a>
