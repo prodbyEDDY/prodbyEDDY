@@ -24,10 +24,10 @@
 ### Открытый код
 
 <p>
-<a href="https://github.com/prodbyEDDY/liqlip"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 1011px)" srcset="https://raw.githubusercontent.com/prodbyEDDY/prodbyEDDY/main/art/liqlip-ru-phone-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/prodbyEDDY/prodbyEDDY/main/art/liqlip-ru-still.webp"><source media="(max-width: 1011px)" srcset="https://raw.githubusercontent.com/prodbyEDDY/prodbyEDDY/main/art/liqlip-ru-phone.webp"><img src="https://raw.githubusercontent.com/prodbyEDDY/prodbyEDDY/main/art/liqlip-ru.webp" width="100%" align="top" alt="Liqlip: сказанные слова появляются в чёрной капсуле и попадают в чат"></picture></a>
+<a href="https://github.com/prodbyEDDY/liqlip"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 1011px)" srcset="https://raw.githubusercontent.com/prodbyEDDY/prodbyEDDY/main/art/liqlip-ru-phone-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/prodbyEDDY/prodbyEDDY/main/art/liqlip-ru-still.webp"><source media="(max-width: 1011px)" srcset="https://raw.githubusercontent.com/prodbyEDDY/prodbyEDDY/main/art/liqlip-ru-phone.webp"><img src="https://raw.githubusercontent.com/prodbyEDDY/prodbyEDDY/main/art/liqlip-ru.webp" width="100%" align="top" alt="Liqlip: говорят «тёмная тема», слова появляются в чёрной капсуле и встают в поиск настроек, и окно темнеет"></picture></a>
 </p>
 
-**Liqlip** печатает то, что ты говоришь, в любой программе. Речь распознаёт модель на 40 МБ прямо на твоём компьютере, поэтому нет ни облака, ни аккаунта, ни лимита слов. Внутри ещё история буфера обмена и скриншоты. Windows и Mac, GPL‑3.0. Rust, Tauri, Svelte.
+**Liqlip** печатает то, что ты говоришь, в любой программе. Речь распознаёт модель на 40 МБ прямо на твоём компьютере, поэтому нет ни облака, ни аккаунта, ни лимита слов. Внутри ещё история буфера обмена и скриншоты, а в Windows и запись экрана. Windows и Mac, GPL‑3.0. Rust, Tauri, Svelte.
 
 <p>
 <a href="https://github.com/prodbyEDDY/liqlip/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/prodbyEDDY/prodbyEDDY/main/art/btn-liqlip-ru-dark.svg"><img src="https://raw.githubusercontent.com/prodbyEDDY/prodbyEDDY/main/art/btn-liqlip-ru-light.svg" height="35" alt="Скачать"></picture></a>

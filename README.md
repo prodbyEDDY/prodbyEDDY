@@ -24,10 +24,10 @@ A music producer signs a beat with "prod. by". I sign my projects the same way.
 ### Open source
 
 <p>
-<a href="https://github.com/prodbyEDDY/liqlip"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 1011px)" srcset="https://raw.githubusercontent.com/prodbyEDDY/prodbyEDDY/main/art/liqlip-phone-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/prodbyEDDY/prodbyEDDY/main/art/liqlip-still.webp"><source media="(max-width: 1011px)" srcset="https://raw.githubusercontent.com/prodbyEDDY/prodbyEDDY/main/art/liqlip-phone.webp"><img src="https://raw.githubusercontent.com/prodbyEDDY/prodbyEDDY/main/art/liqlip.webp" width="100%" align="top" alt="Liqlip: words you say appear in a small black capsule, then land in the chat"></picture></a>
+<a href="https://github.com/prodbyEDDY/liqlip"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 1011px)" srcset="https://raw.githubusercontent.com/prodbyEDDY/prodbyEDDY/main/art/liqlip-phone-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/prodbyEDDY/prodbyEDDY/main/art/liqlip-still.webp"><source media="(max-width: 1011px)" srcset="https://raw.githubusercontent.com/prodbyEDDY/prodbyEDDY/main/art/liqlip-phone.webp"><img src="https://raw.githubusercontent.com/prodbyEDDY/prodbyEDDY/main/art/liqlip.webp" width="100%" align="top" alt="Liqlip: someone says “dark theme”, the words appear in a small black capsule and land in the settings search, then the window turns dark"></picture></a>
 </p>
 
-**Liqlip** types what you say into any app. A 40 MB model recognizes speech on your own computer, so there is no cloud, no account and no word limit. Clipboard history and screenshots are built in. Windows and Mac, GPL‑3.0. Rust, Tauri, Svelte.
+**Liqlip** types what you say into any app. A 40 MB model recognizes speech on your own computer, so there is no cloud, no account and no word limit. Clipboard history and screenshots are built in, and on Windows it records the screen too. Windows and Mac, GPL‑3.0. Rust, Tauri, Svelte.
 
 <p>
 <a href="https://github.com/prodbyEDDY/liqlip/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/prodbyEDDY/prodbyEDDY/main/art/btn-liqlip-dark.svg"><img src="https://raw.githubusercontent.com/prodbyEDDY/prodbyEDDY/main/art/btn-liqlip-light.svg" height="35" alt="Download"></picture></a>
